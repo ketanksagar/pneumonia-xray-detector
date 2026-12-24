@@ -41,11 +41,17 @@ pytest
 ```
 
 ## Results
-Not yet filled in. Run evaluation, then `python -m src.update_readme`.
+Measured on the dataset's test folder.
 
-| Sensitivity | Specificity | ROC AUC |
-|---|---|---|
-| - | - | - |
+| Sensitivity | Specificity | ROC AUC | Accuracy |
+|---|---|---|---|
+| 96.9% | 83.8% | 0.971 | 92.0% |
+
+On 624 test images, the model caught 378 of 390 pneumonia cases (12 missed) and correctly
+passed 196 of 234 normal cases (38 false alarms).
+
+![Confusion matrix](confusion_matrix.png)
+![ROC curve](roc_curve.png)
 
 ## Limitations
 - The images come from young children at a single medical center, so results may not
